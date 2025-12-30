@@ -1,0 +1,27 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+.env/
+myenv/
+venv/
+
+# Data (Crucial: CSVs are often too large for GitHub)
+data/raw_data/*.csv
+data/processed_data/*.csv
+data/external_data/
+
+
+# ML Artifacts (The "Brain" files are often large)
+*.pkl
+mlruns/
+mlflow.db
+
+# OS specific files
+.DS_Store
+Thumbs.db
+# MLOps
+mlruns/
+
+# Streamlit
+.streamlit/
