@@ -21,5 +21,9 @@ FEATURES = [
     'State', 'City', 'Property_Type', 'BHK', 'Size_in_SqFt', 
     'Price_in_Lakhs', 'Age_of_Property', 'Nearby_Schools', 
     'Nearby_Hospitals', 'Amenity_Count', 'Security', 'Parking_Space', 
-    'Facing', 'Owner_Type', 'Availability_Status'
+    'Facing', 'Owner_Type', 'Availability_Status','AQI'
 ]
+CITY_AQI_FALLBACK = {
+    'Delhi': 380, 'Mumbai': 160, 'Bangalore': 85, 
+    'Chennai': 95, 'Hyderabad': 110, 'Pune': 105, 'Kolkata': 210
+}

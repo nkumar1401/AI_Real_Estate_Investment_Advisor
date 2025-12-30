@@ -18,3 +18,5 @@ python-dotenv
 
 # Serialization
 pickle5; python_version < '3.8'
+seaborn
+matplotlib
